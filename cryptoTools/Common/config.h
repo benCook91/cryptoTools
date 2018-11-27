@@ -2,16 +2,16 @@
 
 
 // use the miracl library for curves
-#define USE_MIRACL
+#define ENABLE_MIRACL
 
 // use the relic library for curves
-#define USE_RELIC
+#define ENABLE_RELIC
 
 // include the full GLS header (C++14). If not defined, uses gsl_lite (c++11)
-#define USE_FULL_GSL
+#define ENABLE_FULL_GSL
 
 // compile the circuit library
-//#define USE_CIRCUITS
+//#define ENABLE_CIRCUITS
 
 
 // disables the use of assembly based SHA1
